@@ -6,7 +6,11 @@
 
 ## 1. Objetivo
 
-El objetivo de esta evaluación fue recuperar y procesar información del tráfico aéreo en las cercanías del Aeropuerto Internacional Arturo Merino Benítez, utilizando HDFS y Apache Spark para obtener indicadores relacionados con la altitud y velocidad de las aeronaves.
+En esta evaluación recuperativa me correspondió desarrollar la parte común y el Caso B, correspondiente a la Evaluación N.º 3 de Apache Spark.
+
+El objetivo fue recuperar información del tráfico aéreo en las cercanías del Aeropuerto Internacional Arturo Merino Benítez, almacenar los datos en HDFS y procesarlos mediante PySpark para obtener indicadores sobre la cantidad de observaciones por rango de altitud y la velocidad promedio de las aeronaves.
+
+Durante el desarrollo apliqué los conocimientos y herramientas trabajados durante el semestre, verificando cada etapa del proceso mediante sus respectivas evidencias.
 
 ## 2. Infraestructura utilizada
 
